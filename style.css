@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  background: #4caf50;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+#controls {
+  text-align: center;
+  margin: 20px 0;
+}
+
+#title {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+#race-selector {
+  font-size: 16px;
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+#race-track {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  background: #4caf50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.race-ground {
+  width: 90%;
+  height: 500px;
+  background: #4caf50;
+  border: 5px solid white;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lane {
+  height: 18%;
+  background: linear-gradient(
+    to bottom,
+    #4caf50 30%,
+    #388e3c 30%,
+    #388e3c 70%,
+    #4caf50 70%
+  );
+  border-top: 5px solid #4e4e4e;
+  border-bottom: 5px solid #4caf50;
+  position: relative;
+}
+
+.horse-container {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  transform: translateY(-50%);
+  animation: moveRight 2s ease-out forwards;
+}
+
+.horse-container img {
+  width: 120px;
+}
+
+.label {
+  margin-top: 5px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 4px;
+  border-radius: 5px;
+  font-size: 12px;
+  text-align: center;
+}
+
+@keyframes moveRight {
+  from {
+    left: 0;
+  }
+  to {
+    left: var(--final-left);
+  }
+}
+
+#race-card {
+  margin: 40px auto;
+  width: 80%;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#race-card h2 {
+  margin-bottom: 20px;
+  color: #4caf50;
+}
+
+#winner-info {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+#winner-info img {
+  width: 100px;
+  margin-bottom: 10px;
+}
