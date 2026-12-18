@@ -1,5 +1,5 @@
 /// My API Key variable for easy interchangeable use ///
-const apiKey = "6fdbde8f81msh63280986cdceb97p18381ajsn11de0859f421";
+const apiKey = "ENTER_API_KEY_HERE";
 
 // Horse Images Array //
 const horseImages = [
